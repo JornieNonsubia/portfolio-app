@@ -1,10 +1,9 @@
 import { Component } from '@angular/core';
-import { HeaderComponent } from '../header-component/header-component';
-import { FooterComponent } from '../footer-component/footer-component';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-home-component',
-  imports: [HeaderComponent, FooterComponent],
+  imports: [RouterLink],
   templateUrl: './home-component.html',
   styleUrl: './home-component.scss',
 })
