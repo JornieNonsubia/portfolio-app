@@ -1,0 +1,15 @@
+.toy-object {
+    margin: 25px;
+    min-width: 200px;
+    min-height: 150px;
+    background-color: green;
+}
+
+.toy-container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.toy-empty {
+    background-color: red;
+}
